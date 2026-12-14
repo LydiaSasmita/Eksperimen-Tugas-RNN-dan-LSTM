@@ -1,0 +1,1 @@
+# Eksperimen-Tugas-RNN-dan-LSTM
